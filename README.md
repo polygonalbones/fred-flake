@@ -1,15 +1,17 @@
 # fred-flake
-Nix flake packing the fr(iendly) ed(itor)
+Nix flake packing the [fr(iendly) ed(itor)](https://fred-dev.tech/)
 
 ## Usage
 Add the flake to your system flake:
 ```nix
 inputs = {
+  # ...other inputs above
+
   fred = {
     url = "github:polygonalbones/fred-flake";
     inputs.nixpkgs.follows = "nixpkgs";
-  }
-}
+  };
+};
 ```
 then you can add it to your systemPackages in your `/etc/nixos/configuration.nix`:
 ```nix
